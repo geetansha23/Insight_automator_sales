@@ -1,0 +1,13 @@
+Date,Product_Category,Region,Units_Sold,Unit_Price,Revenue,Status
+2026-01-05,Electronics,North,120,499.99,59998.80,Completed
+2026-01-12,Clothing,South,340,29.99,10196.60,Completed
+2026-01-18,Electronics,East,85,699.99,59499.15,Completed
+2026-01-25,Food & Beverage,West,520,12.99,6754.80,Completed
+2026-02-03,Clothing,North,210,49.99,10497.90,Completed
+2026-02-10,Electronics,South,95,599.99,56999.05,Cancelled
+2026-02-14,Food & Beverage,East,380,9.99,3796.20,Completed
+2026-02-20,Furniture,West,45,899.99,40499.55,Completed
+2026-03-02,Electronics,North,150,449.99,67498.50,Completed
+2026-03-08,Clothing,East,275,39.99,10997.25,Completed
+2026-03-15,Food & Beverage,South,490,11.99,5875.10,Completed
+2026-03-22,Furniture,North,30,1199.99,35999.70,Cancelled
